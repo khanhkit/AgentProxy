@@ -289,7 +289,7 @@ CMD ["node", "dev/run-standalone.mjs"]
 # artifacts remain ABI-compatible. The dev image intentionally retains npm and
 # a POSIX shell because AgentProxy invokes npm at runtime and has a shell
 # entrypoint. Trivy v0.69.3 reports 0 HIGH/CRITICAL on this exact index digest.
-FROM cgr.dev/chainguard/node@sha256:37ea42c0860729767b090a7c700c836eac660eb4bcfee3b5fe63eb85acd63df4 AS runner-base
+FROM cgr.dev/chainguard/node@sha256:707831aeb4f176a0acc04436a846375386fed235be646d51828ba1cce53afa52 AS runner-base
 USER root
 WORKDIR /app
 # Chainguard Node already provides the non-root node user/group.
